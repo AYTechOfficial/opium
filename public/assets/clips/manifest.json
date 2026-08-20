@@ -1,0 +1,98 @@
+[
+	{
+		"name": "aerobicdance",
+		"clip": "aerobic-dance_315220",
+		"duration": 15.1333,
+		"tracks": 202
+	},
+	{
+		"name": "airdance",
+		"clip": "air-dance-378933",
+		"duration": 9.3333,
+		"tracks": 202
+	},
+	{
+		"name": "catwalk-end-378898",
+		"clip": "catwalk-end-378898",
+		"duration": 1.5667,
+		"tracks": 202
+	},
+	{
+		"name": "catwalk-loop-378982",
+		"clip": "catwalk-loop-378982",
+		"duration": 1.2833,
+		"tracks": 202
+	},
+	{
+		"name": "catwalk-start-378915",
+		"clip": "catwalk-start-378915",
+		"duration": 0.5167,
+		"tracks": 202
+	},
+	{
+		"name": "change-pose",
+		"clip": "change-pose-379001",
+		"duration": 18.0167,
+		"tracks": 202
+	},
+	{
+		"name": "dancegracefully",
+		"clip": "dance-graceful-378939",
+		"duration": 23.2,
+		"tracks": 202
+	},
+	{
+		"name": "relax",
+		"clip": "relax-378947",
+		"duration": 17.6667,
+		"tracks": 202
+	},
+	{
+		"name": "sittalk",
+		"clip": "sit-talk-378925",
+		"duration": 19.65,
+		"tracks": 202
+	},
+	{
+		"name": "standtalk",
+		"clip": "stand-talk-378997",
+		"duration": 28.1333,
+		"tracks": 202
+	},
+	{
+		"name": "walk-1start-378927",
+		"clip": "walk-1start-378927",
+		"duration": 1.0833,
+		"tracks": 202
+	},
+	{
+		"name": "walk-2loop-379004",
+		"clip": "walk-2loop-379004",
+		"duration": 1.6167,
+		"tracks": 202
+	},
+	{
+		"name": "walk-3end-378983",
+		"clip": "walk-3end-378983",
+		"duration": 1,
+		"tracks": 202
+	},
+	{
+		"name": "walk-relaxed-1start-379003",
+		"clip": "walk-relaxed-1start-379003",
+		"duration": 6.65,
+		"tracks": 202
+	},
+	{
+		"name": "walk-relaxed-2loop-378986",
+		"clip": "walk-relaxed-2loop-378986",
+		"duration": 5.1667,
+		"tracks": 202
+	},
+	{
+		"name": "walk-relaxed-3end-378968",
+		"clip": "walk-relaxed-3end-378968",
+		"duration": 4.7667,
+		"tracks": 202
+	}
+]
